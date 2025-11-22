@@ -1,0 +1,74 @@
+/* Genel ayarlar */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff7ee5, #7db0ff, #4fffbb);
+    background-size: 400% 400%;
+    animation: bgMove 12s ease infinite;
+    padding: 50px 0;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    width: 700px;
+    margin: auto;
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+}
+
+.title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* İçerik bölümleri */
+.content-section {
+    margin-bottom: 20px;
+}
+
+.toggle-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #ff4ec1, #67ff98);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #ff6ecb, #7effa1);
+}
+
+/* Gizli içerik */
+.content {
+    display: none;
+    padding: 15px 20px;
+    margin-top: 10px;
+    border-radius: 12px;
+    background: #f7f7f7;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: all 0.5s ease;
+}
+
+.content h2 {
+    color: #6e7ffc;
+    margin-top: 0;
+}
+
+.content p {
+    font-size: 16px;
+    line-height: 1.5;
+}
